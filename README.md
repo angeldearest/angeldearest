@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
+<p>
+wip !!! im lazy sorry...
 
-<!--
-**angeldearest/angeldearest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href=https://castielnvk.straw.page>click here 4 strawp</a>
 
-Here are some ideas to get you started:
+“ Just need you to tell me we ' re alright , tell me we ' re okay ! ”
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![](https://i.pinimg.com/736x/f1/34/7d/f1347dd447b4e1abb61cf6c15f38d3f1.jpg)
+
+sign these and i kiss dean <a href=https://mishtiel.atabook.org>atabook</a> + <a href=https://colormytree.me/2026/01HHSV45KRW99F6BH10K6J1WHC>tree</a>
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=9xhdidq3rk6qweco51iw894gl&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=6bb9f5&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=9xhdidq3rk6qweco51iw894gl&redirect=true)
+</p>
+
+</div>
