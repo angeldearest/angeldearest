@@ -1,8 +1,7 @@
 <div align="center">
 <p>
-wip !!! im lazy sorry...
 
-<a href=https://castielnvk.straw.page>click here 4 strawp</a>
+<a href=https://castielnvk.straw.page>click here 4 strawp</a> <a href=https://rentry.co/mishtiel>rentry</a>
 
 “ Just need you to tell me we ' re alright , tell me we ' re okay ! ”
 
