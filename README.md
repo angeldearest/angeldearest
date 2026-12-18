@@ -13,7 +13,7 @@ call me misha or castiel , im **eighteen** and im not interested in befriending 
 
 <details>
 <summary>main interests of mine</summary>
-  <p>**supernatural** , identity v , nullscape</p>
+  <p>supernatural , identity v , nullscape</p>
 </details>
 
 <details>
